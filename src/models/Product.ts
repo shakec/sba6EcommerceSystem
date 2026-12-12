@@ -1,7 +1,7 @@
 // Define a Product class that includes the appropriate properties based on data provided in the API response.
 // Include methods displayDetails() and getPriceWithDiscount(), and implement them appropriately based on the provided data.
 
-export class Product {
+export default class Product {
     id: number
     title: string
     price: number
@@ -19,7 +19,7 @@ export class Product {
     }
 
     getPriceWithDiscount(): number {
-        return this.price - this.discountPercentage
+        return (this.price * this.discountPercentage) / 100
     }
 
 }
