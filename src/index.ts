@@ -29,10 +29,12 @@ async function getItem() {
             console.log(fakeProduct.getPriceWithDiscount())
     
             // calculate and displays discount
-            console.log(`The discount is $${calculateDiscount(fakeProduct.discountPercentage)(fakeProduct.price)}`)
+            console.log(`The discount is $${calculateDiscount(fakeProduct.discountPercentage)(fakeProduct.price).toFixed(2)}`)
     
             // calclulate and displays tax amount
-            console.log(`The tax is $${calculateTax(fakeProduct)()}`)
+            console.log(`The tax is $${calculateTax(fakeProduct)().toFixed(2)}`)
+            
+            console.log('------------------------')
         }
 
     } catch(error) {

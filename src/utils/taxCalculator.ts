@@ -12,10 +12,10 @@ export function calculateTax(product: Product) {
         // return dollar amount contingent on product category
         // taxRule[0][1] is grocery, .03
         if (product.category[0] === taxRule[0][0]) {
-            return product.price * taxRule[0][1]
+            return (product.price * taxRule[0][1]) / 100
         } else {
             // taxRule[1][1] is standard, 0.0475
-            return product.price * taxRule[1][1]
+            return (product.price * taxRule[1][1]) / 100
         }
     }
 }
