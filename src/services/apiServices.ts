@@ -12,12 +12,15 @@ export async function getProduct() {
             throw new Error("Something went wrong, the data isn't loading")
         }
         const data = await response.json()
-
-        console.log(data.product)
+        
+        // return product array
+        return data.products
 
     } catch(error) {
-        console.error("Error: ", error)
+        if (error instanceof Error) {
+            console.error("Error: ", error)
+        } else {
+            console.log("Unknown error")
+        }
     }
 }
-
-getProduct()

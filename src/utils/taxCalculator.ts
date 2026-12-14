@@ -5,7 +5,7 @@ import { Product } from '../models/Product.js'
 // got this little tuple pair trick from this guy: https://youtu.be/U9O0TQb6xg0?si=MSGDiEKKyQZzl1T9 :D which will allow me to define a limited array within a tuple
 
 // updating rates .3 → 0.03 & 4.75 → 0.0475
-const taxRule = [['grocery', 0.03], ['standard', 0.0475]] as const // to specify to typescript this is a fixed array
+const taxRule = [['groceries', 0.03], ['standard', 0.0475]] as const // to specify to typescript this is a fixed array
 
 export function calculateTax(product: Product) {
     return function () {
