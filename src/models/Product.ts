@@ -1,17 +1,19 @@
 // Define a Product class that includes the appropriate properties based on data provided in the API response.
 // Include methods displayDetails() and getPriceWithDiscount(), and implement them appropriately based on the provided data.
 
-export default class Product {
+export class Product {
     id: number
     title: string
     price: number
     discountPercentage: number
+    category: [string, number]
     
-    constructor(id: number, title: string, price: number, discountPercentage: number) {
+    constructor(id: number, title: string, price: number, discountPercentage: number, category:[string, number]) {
         this.id = id
         this.title = title
         this.price = price
         this.discountPercentage = discountPercentage 
+        this.category = category
     }
 
     displayDetails(): string {
